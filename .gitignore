@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Generated audio / recordings (use `git add -f` to force-commit a reference file)
+*.wav
+*.flac
+*.aiff
+*.aif
